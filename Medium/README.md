@@ -6,7 +6,7 @@ This directory contains solutions to LeetCode problems classified as **Medium** 
 
 Solutions should be named using the format: `<problem_number>_<problem_name>.<extension>`
 
-Example: `3_longest_substring.py`, `15_three_sum.java`
+Example: `3_longest_substring_without_repeating_characters.py`, `15_three_sum.java`
 
 ## Template
 

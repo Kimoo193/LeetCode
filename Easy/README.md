@@ -6,7 +6,7 @@ This directory contains solutions to LeetCode problems classified as **Easy** di
 
 Solutions should be named using the format: `<problem_number>_<problem_name>.<extension>`
 
-Example: `1_two_sum.py`, `2_add_two_numbers.java`
+Example: `1_two_sum.py`, `9_palindrome_number.java`
 
 ## Template
 
